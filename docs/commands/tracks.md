@@ -13,6 +13,10 @@ Gets information about the track you're currently listening to or searching for.
 Options:
 
 * Track - A track you want to search for. You can either use the built-in Last.fm search or separate the artist and trackname yourself using a | as separator.
+* Noredirect - Disable Last.fm track redirects with `noredirect`/`nr`
+{ .cmd-text }
+* Redirects - Turn Last.fm track redirects off
+{ .cmd-slash }
 
 !!! note cmd-text "Examples"
     `.tr`
@@ -42,6 +46,10 @@ Options:
 * Track - A track you want to search for. You can either use the built-in Last.fm search or separate the artist and trackname yourself using a | as separator.
 * Time period - Only count plays in a specific time period. Defaults to alltime. Periods older than two months are supporter only.
 * User - Select another user by mention, Discord ID or Last.fm username (`lfm:username`)
+* Noredirect - Disable Last.fm track redirects with `noredirect`/`nr`
+{ .cmd-text }
+* Redirects - Turn Last.fm track redirects off
+{ .cmd-slash }
 
 Available time periods: `weekly`, `monthly`, `quarterly`, `half`, `yearly`, `two-year` or `alltime` (`w`, `m`, `q`, `h`, `y`, `2y` or `a`). You can also use a year or month, like `2024` or `march`.
 
@@ -216,6 +224,10 @@ Options:
 
 * Track - A track you want to search for. You can either use the built-in Last.fm search or separate the artist and trackname yourself using a | as separator.
 * Mode - Response mode, change your default with [`.mode`](./index.md#mode-md-customize){ .cmd-text }[`/mode`](./index.md#mode-md-customize){ .cmd-slash }
+* Noredirect - Disable Last.fm track redirects with `noredirect`/`nr`
+{ .cmd-text }
+* Redirects - Turn Last.fm track redirects off
+{ .cmd-slash }
 * Nofilter - Disable server filters with `nofilter`/`nf`
 { .cmd-text }
 * No-filter - Disable server filters
@@ -257,6 +269,10 @@ Options:
 
 * Track - A track you want to search for. You can either use the built-in Last.fm search or separate the artist and trackname yourself using a | as separator.
 * Mode - Response mode, change your default with [`.mode`](./index.md#mode-md-customize){ .cmd-text }[`/mode`](./index.md#mode-md-customize){ .cmd-slash }
+* Noredirect - Disable Last.fm track redirects with `noredirect`/`nr`
+{ .cmd-text }
+* Redirects - Turn Last.fm track redirects off
+{ .cmd-slash }
 * Private - Only show the response to you
 { .cmd-slash }
 
@@ -289,6 +305,10 @@ Options:
 
 * Track - A track you want to search for. You can either use the built-in Last.fm search or separate the artist and trackname yourself using a | as separator.
 * Mode - Response mode, change your default with [`.mode`](./index.md#mode-md-customize){ .cmd-text }[`/mode`](./index.md#mode-md-customize){ .cmd-slash }
+* Noredirect - Disable Last.fm track redirects with `noredirect`/`nr`
+{ .cmd-text }
+* Redirects - Turn Last.fm track redirects off
+{ .cmd-slash }
 * Hide-private - Hide users with a private privacy setting
 { .cmd-slash }
 

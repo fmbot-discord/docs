@@ -1,6 +1,5 @@
 site_name: .fmbot
 site_url: https://fm.bot/
-repo_url: https://github.com/fmbot-discord/fmbot
 repo_name: fmbot
 site_description: Welcome to .fmbot! .fmbot is a social Discord bot that provides music statistics for you, your friends, and your fellow server members.
 theme:

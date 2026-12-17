@@ -61,6 +61,7 @@ Markdown conventions (Python-Markdown `attr_list`; the attribute list must be on
 - `!!! note cmd-text "Examples"` / `!!! note cmd-slash "Examples"` — per-mode example blocks. Text-only commands keep a plain `!!! note "Examples"` so both modes show it.
 - `{ .cmd-text }` / `{ .cmd-slash }` on the line after a list item or paragraph for per-mode options.
 - Inline: `` `.update full`{ .cmd-text }`` `` `/update type:Full`{ .cmd-slash } ``.
-- Slash parameter names and choices must match the bot; the catalog in `HelpService.cs` (fmbot repo) is the source of truth. Slash example style: `/wk artist:COMA mode:Image`, booleans `True`/`False`, users as `user:lastfmusername`.
+- Slash parameter names and choices must match the bot; the catalog in `HelpService.cs` (fmbot repo, `../fmbot` in the workspace) is the source of truth. Choice values are the NetCord enum field names, not the bot's `[Option("…")]` display labels, so read them from the enum instead of writing them from memory. Slash example style: `/wk artist:COMA mode:Image`, booleans `True`/`False`, users as `user:lastfmusername`.
+- Wording: "WhoKnows" is one word and "alltime" is one word, in headings and prose. Command names stay lowercase (`.whoknows`, `/wk`).
 - Server settings pages don't badge every command; they carry one `!!! info cmd-slash` note pointing at `/settings`.
 - Analytics: `cmd-mode.js` sends GA4 events `cmd_mode_session` (once per session: `mode`, `origin` = default/stored/url) and `cmd_mode_switch` (`from`, `to`, `source` = header/homepage/add_to_account, `origin`, `switch_count`), and sets user property `cmd_mode`. Register `cmd_mode` as a custom user property and the event params as custom dimensions in GA4 to report on them.

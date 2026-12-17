@@ -160,6 +160,10 @@ Options:
 
 * Track - A track you want to search for. You can either use the built-in Last.fm search or separate the artist and trackname yourself using a | as separator.
 * Mode - Response mode, change your default with [`.mode`](./index.md#mode-md-customize){ .cmd-text }[`/mode`](./index.md#mode-md-customize){ .cmd-slash }
+* Noredirect - Disable Last.fm track redirects with `noredirect`/`nr`
+{ .cmd-text }
+* Redirects - Turn Last.fm track redirects off
+{ .cmd-slash }
 * Private - Only show the response to you
 { .cmd-slash }
 
